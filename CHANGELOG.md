@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/common-grants/ts-cg-grants-gov/compare/v0.4.0...v0.5.0) (2026-12-29)
+
+
+### Features
+
+* support @common-grants/sdk 0.10.0 ([#42](https://github.com/common-grants/ts-cg-grants-gov/issues/42)) ([dab05c2](https://github.com/common-grants/ts-cg-grants-gov/commit/dab05c29ee1004cf7378fd43231dd22144751767)), closes [#41](https://github.com/common-grants/ts-cg-grants-gov/issues/41)
+
 ## [0.4.0](https://github.com/common-grants/ts-cg-grants-gov/compare/v0.3.1...v0.4.0) (2026-10-30)
 
 
